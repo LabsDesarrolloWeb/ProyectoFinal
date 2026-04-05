@@ -1,3 +1,3 @@
 # ProyectoFinal
 
-Mi parte diego romero mora
+Mi parte diego
